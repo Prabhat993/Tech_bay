@@ -1,0 +1,23 @@
+=======================================================
+  TRAINED MODEL VERIFICATION
+=======================================================
+  File: C:\Users\Prabhat\Desktop\TechBay\techbay-ai\models\recommendation_model.pkl
+  File size: 3.24 MB
+  Version: 1.0.0
+  Trained at: 2026-04-02T09:53:51.882716
+  Total products: 600
+  TF-IDF features: 1111
+  TF-IDF matrix: (600, 1111)
+  Similarity matrix: (600, 600)
+  Vocabulary size: 1111
+
+  TEST: Recommendations for 'Pulse Smart X Plus' (Smartphones)
+  --------------------------------------------------
+  1. Pulse Smart X Air (Smartphones) - $1267.27 [score: 0.7008]
+  2. Aura Smart X One (Smartphones) - $400.10 [score: 0.5818]
+  3. Aura Communicator Plus (Smartphones) - $498.37 [score: 0.5265]
+  4. Vertex Smart X Ultra (Smartphones) - $395.34 [score: 0.5048]
+  5. Pulse Book Plus (Laptops) - $539.01 [score: 0.4300]
+
+  STATUS: MODEL IS TRAINED AND READY
+=======================================================
